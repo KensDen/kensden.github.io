@@ -152,7 +152,7 @@
   </header>
 
   <main class="guide">
-    <p class="note">Unofficial and not affiliated with Anthropic. Written from Anthropic’s exam guides for CCAO-F and CCAR-F and Anthropic’s public documentation, checked 12 October 2026. Exam details change: confirm everything below against the current exam guide before you book.</p>
+    <p class="note">Unofficial and not affiliated with Anthropic. Written from Anthropic’s exam guides for CCAO-F (version 1.1, effective 7 December 2026) and CCAR-F (version 1.2, December 2026) and Anthropic’s public documentation, checked 10 December 2026. Exam details change: confirm everything below against the current exam guide before you book.</p>
 
     <p>Practice with the companion drill: <a href="claude-cert-drill.html?exam=ccao-f">Claude Cert Drill</a>.</p>
 
@@ -160,9 +160,9 @@
     <table class="facts" aria-labelledby="exam-facts">
       <tbody>
         <tr><th scope="row">Exam code</th><td>CCAO-F</td></tr>
-        <tr><th scope="row">Items</th><td>60</td></tr>
-        <tr><th scope="row">Format</th><td>Multiple choice and multiple response (each item says how many to pick)</td></tr>
-        <tr><th scope="row">Time</th><td>120 minutes, about 2 minutes per item</td></tr>
+        <tr><th scope="row">Items</th><td>70, of which 60 are scored; the 10 unscored items aren’t marked</td></tr>
+        <tr><th scope="row">Format</th><td>Scenario-based multiple choice and multiple response (each item says how many to pick)</td></tr>
+        <tr><th scope="row">Time</th><td>120 minutes, under 2 minutes per item</td></tr>
         <tr><th scope="row">Passing score</th><td>720 on a scaled range of 100 to 1,000</td></tr>
         <tr><th scope="row">Delivery</th><td>Pearson VUE, online proctored or at a test center</td></tr>
         <tr><th scope="row">Fee</th><td>$99 list</td></tr>
@@ -179,7 +179,7 @@
       <tbody>
         <tr><th scope="row">Exam code</th><td>CCAR-F</td></tr>
         <tr><th scope="row">Items</th><td>60</td></tr>
-        <tr><th scope="row">Format</th><td>Scenario-based: 4 scenarios drawn at random from a published bank of 6. Multiple choice and multiple response (each item says how many to pick)</td></tr>
+        <tr><th scope="row">Format</th><td>Scenario-based: 4 scenarios drawn at random from a published bank of 6. Multiple choice</td></tr>
         <tr><th scope="row">Time</th><td>120 minutes</td></tr>
         <tr><th scope="row">Passing score</th><td>720 on a scaled range of 100 to 1,000</td></tr>
         <tr><th scope="row">Delivery</th><td>Pearson VUE, online proctored or at a test center</td></tr>
@@ -207,54 +207,55 @@
         <tr><th scope="col" class="n">#</th><th scope="col">Domain</th><th scope="col" class="w">Weight</th></tr>
       </thead>
       <tbody>
-        <tr><td class="n">1</td><td>Prompting and Task Execution</td><td class="w">14%</td></tr>
-        <tr><td class="n">2</td><td>Output Evaluation and Validation</td><td class="w">21%</td></tr>
-        <tr><td class="n">3</td><td>Product and Model Selection</td><td class="w">12%</td></tr>
-        <tr><td class="n">4</td><td>Workflow Integration and Solution Design</td><td class="w">16%</td></tr>
-        <tr><td class="n">5</td><td>Configuration and Knowledge Management</td><td class="w">12%</td></tr>
-        <tr><td class="n">6</td><td>Governance, Risk, and Responsible Use</td><td class="w">15%</td></tr>
-        <tr><td class="n">7</td><td>Troubleshooting and Optimization</td><td class="w">10%</td></tr>
+        <tr><td class="n">1</td><td>Task Definition and Prompting</td><td class="w">15%</td></tr>
+        <tr><td class="n">2</td><td>Output Evaluation and Quality Control</td><td class="w">20%</td></tr>
+        <tr><td class="n">3</td><td>Capability, Model, and Context Selection</td><td class="w">15%</td></tr>
+        <tr><td class="n">4</td><td>Workflow Design and Integration</td><td class="w">18%</td></tr>
+        <tr><td class="n">5</td><td>Configuration and Knowledge Management</td><td class="w">15%</td></tr>
+        <tr><td class="n">6</td><td>Responsible Use, Data Protection, and Governance</td><td class="w">17%</td></tr>
       </tbody>
     </table>
+    <p>Since 7 December 2026 the blueprint has six domains, not seven. Troubleshooting and Optimization is gone as a domain: diagnosing a weak prompt now sits in Domain 1, and tracing a configuration whose output has slipped sits in Domain 5.</p>
 
     <p><strong>Calibrate first.</strong> This is not a security exam and not a developer exam. The candidate it is written for uses Claude every day in operations, marketing, project management or a similar role. Good judgment about work carries you a long way.</p>
-    <p><strong>Where experienced people slip.</strong> Daily use does not guarantee you know the whole feature surface. Domains 3 and 5, 24% together, test exactly that: model tier tradeoffs, context and memory, Projects configuration, connectors and instructions. Most candidates’ study hours belong there.</p>
+    <p><strong>Where experienced people slip.</strong> Daily use does not guarantee you know the whole feature surface. Domains 3 and 5, 30% together, test exactly that: choosing a capability, model tiers and effort levels, context and memory, Projects configuration, Skills, connectors and instructions. Most candidates’ study hours belong there.</p>
 
     <h2 id="study-plan">Study plan, in priority order</h2>
 
-    <h3>First: Domains 3 and 5 (24%, the feature surface)</h3>
-    <p><strong>Domain 3, Product and Model Selection.</strong> Choosing among Claude’s features (Projects, research, chat, artifacts), telling the model tiers apart, matching a model to cost, speed and quality needs, and managing context and memory: when to restart, summarize or carry forward.</p>
+    <h3>First: Domains 3 and 5 (30%, the feature surface)</h3>
+    <p><strong>Domain 3, Capability, Model, and Context Selection.</strong> Choosing among Claude’s capabilities (chat, Projects, artifacts, research, code-executed analysis, Skills, connectors and memory), telling the model tiers and effort levels apart, matching them to quality, speed and cost, and managing context and memory: when to restart, summarize, persist to a Project or rely on memory.</p>
     <ul>
       <li>Read the current model overview in Anthropic’s documentation. Lineups change, so read it now rather than trusting what you remember.</li>
-      <li>For each tier, be able to say in one sentence what kind of task it fits. High-volume, low-complexity drafting belongs on a faster, cheaper tier, not the most capable one.</li>
-      <li>Get precise on context limits and memory, and on when to start a fresh conversation versus summarize and carry forward. That judgment shows up as scenario items.</li>
+      <li>For each tier, be able to say in one sentence what kind of task it fits. High-volume, low-complexity drafting belongs on a faster, cheaper tier, not the most capable one. Effort is a second dial: a lower level often fits routine work better than a different model.</li>
+      <li>Get precise on context and memory: when to start a fresh conversation versus summarize and carry forward, how to review, edit and delete memories, and what an incognito chat does and doesn’t do. That judgment shows up as scenario items.</li>
     </ul>
-    <p><strong>Domain 5, Configuration and Knowledge Management.</strong> Setting up Projects with instructions and knowledge, managing uploaded knowledge and connectors, writing effective instructions, and keeping configurations current.</p>
+    <p><strong>Domain 5, Configuration and Knowledge Management.</strong> Setting up Projects with instructions, knowledge, Skills and scoped memory, managing uploads and connectors, writing persistent instructions, and working out which layer is to blame when a configuration’s output slips.</p>
     <ul>
-      <li>Go past your personal habits into the full feature surface: what a Project accepts as knowledge, how connectors attach, and how project instructions differ from steering inside one conversation.</li>
-      <li>Build one throwaway Project from scratch with instructions, an uploaded file and a connector, just to touch every setting once.</li>
-      <li>Don’t skim the maintenance objective. Knowing when instructions and knowledge go stale is its own testable idea.</li>
+      <li>Go past your personal habits into the full feature surface: what a Project accepts as knowledge, how connectors attach, how project instructions differ from steering inside one conversation, and when a requirement belongs in an instruction, a knowledge file or a Skill.</li>
+      <li>Build one throwaway Project from scratch with instructions, an uploaded file, a Skill and a connector, just to touch every setting once.</li>
+      <li>Don’t skim the maintenance objective. When output drifts, the cause can be the instructions, a stale knowledge file, a changed Skill version or accumulated memory, and telling which is its own testable idea.</li>
     </ul>
-    <p>Primary sources: <a href="https://support.claude.com" target="_blank" rel="noopener">Claude Help Center<span class="sr-only"> (opens in a new tab)</span></a> for app features, and <a href="https://docs.claude.com" target="_blank" rel="noopener">Claude Docs<span class="sr-only"> (opens in a new tab)</span></a> for models and the platform. Review Projects, Artifacts, Memory, Skills and Code Execution in particular.</p>
+    <p>Primary sources: <a href="https://support.claude.com/en/" target="_blank" rel="noopener">Claude Help Center<span class="sr-only"> (opens in a new tab)</span></a> for app features, and <a href="https://platform.claude.com/docs/en/home" target="_blank" rel="noopener">Claude Docs<span class="sr-only"> (opens in a new tab)</span></a> for models and the platform. Review Projects, Artifacts, research, Memory and incognito chats, Skills, connectors and code execution in particular.</p>
 
-    <h3>Second: Domain 2 (21%, the largest domain)</h3>
-    <p>Judging outputs for accuracy and completeness, spotting hallucinations, inconsistency and bias, fact-checking, deciding when a human must review, adapting output for an audience, and choosing the output format.</p>
+    <h3>Second: Domain 2 (20%, the largest domain)</h3>
+    <p>Judging outputs for accuracy, completeness and fitness for purpose, spotting hallucinations, inconsistency and bias, verifying against sources, deciding how deep a review must go and when to escalate, adapting output for an audience, and choosing the output format.</p>
     <ul>
       <li>Learn hallucination <em>patterns</em>, especially fabricated specifics that look authoritative, like citation numbers or exact figures.</li>
-      <li>Treat format choice (an artifact, inline text or structured data) as a judgment call. It is a product-feature question dressed as an evaluation question, and it is easy to under-study.</li>
+      <li>Treat format choice (an artifact, inline text, structured data, a Skill-produced document or a code-executed result) as a judgment call. When a figure must be exact, have Claude compute it with code rather than state it in prose. It is a product-feature question dressed as an evaluation question, and it is easy to under-study.</li>
+      <li>Know the difference between an internal draft and an external deliverable. The higher the stakes, the more you verify independently before it goes out.</li>
     </ul>
 
-    <h3>Third: Domains 1, 4 and 7 (40%, confirm rather than learn)</h3>
-    <p>Prompting, workflow integration and stakeholder communication, and troubleshooting prompts that underperform. Read each objective and rate yourself honestly. Anything unfamiliar becomes a study item; the rest you likely do already.</p>
+    <h3>Third: Domains 1 and 4 (33%, confirm rather than learn)</h3>
+    <p>Prompting, breaking big tasks into steps, and diagnosing prompts that underperform; then workflow design, repeatable workflows and explaining what Claude can and can’t do to stakeholders. One objective here is new to most people: deciding which steps of a workflow Claude executes, which a person keeps and which a person reviews, and spotting over-delegation. Read each objective and rate yourself honestly. Anything unfamiliar becomes a study item; the rest you likely do already.</p>
 
-    <h3>Last: Domain 6 (15%, verify)</h3>
-    <p>Appropriate and inappropriate uses, data sensitivity and privacy, organizational AI policy and ethics. If you work under an AI use policy already, read the objectives, confirm nothing surprises you and spend the time elsewhere.</p>
+    <h3>Last: Domain 6 (17%, verify)</h3>
+    <p>Appropriate and inappropriate uses, trust in third-party Skills and connectors, Anthropic’s Usage Policy, data protection in practice (classification, redaction, what to upload for analysis, memory and incognito controls), organizational AI policy and ethics, and telling a policy gap from a training gap. If you work under an AI use policy already, read the objectives, confirm nothing surprises you and spend the time elsewhere.</p>
 
     <h2 id="resources">Resources, in order of authority</h2>
     <ol>
-      <li><strong>The official exam guide for CCAO-F.</strong> Its blueprint section is the checklist: rate yourself against every objective. Its sample items show the question style.</li>
-      <li><strong>Anthropic’s prep course for CCAO-F.</strong> The primary prep material where you have access to it.</li>
-      <li><strong>Anthropic’s documentation:</strong> the <a href="https://support.claude.com" target="_blank" rel="noopener">Claude Help Center<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://docs.claude.com" target="_blank" rel="noopener">Claude Docs<span class="sr-only"> (opens in a new tab)</span></a>.</li>
+      <li><strong>The official exam guide for CCAO-F,</strong> version 1.1 for exams from 7 December 2026, on the Anthropic Partner Academy. Its blueprint section is the checklist: rate yourself against every objective. Its sample items show the question style.</li>
+      <li><strong>Anthropic’s prep course for CCAO-F.</strong> The primary prep material where you have access to it. The exam guide also points to Anthropic’s AI Fluency framework and its four competencies: Delegation, Description, Discernment and Diligence.</li>
+      <li><strong>Anthropic’s documentation:</strong> the <a href="https://support.claude.com/en/" target="_blank" rel="noopener">Claude Help Center<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://platform.claude.com/docs/en/home" target="_blank" rel="noopener">Claude Docs<span class="sr-only"> (opens in a new tab)</span></a>.</li>
       <li><strong>People who have sat it.</strong> They can describe difficulty and emphasis, but not content.</li>
       <li><strong>Third-party practice sets,</strong> including the <a href="claude-cert-drill.html?exam=ccao-f">Claude Cert Drill</a>. Treat all of them, mine included, as unofficial and never as a substitute for items 1 to 3.</li>
     </ol>
@@ -265,8 +266,8 @@
       <li>Fee confirmed at checkout</li>
       <li>Government photo ID, unexpired, with your name exactly as registered</li>
       <li>Testing online: desk clear of notes, phone and second monitor</li>
-      <li>Rated yourself against every objective in all seven domains</li>
-      <li>Built one throwaway Project with instructions, knowledge and a connector</li>
+      <li>Rated yourself against every objective in all six domains</li>
+      <li>Built one throwaway Project with instructions, knowledge, a Skill and a connector, and reviewed your memories</li>
       <li>Read the current model overview within the last week</li>
       <li>One “Timed mock” run on the drill, scored</li>
       <li>Renewal date on the calendar, 12 months from the day you pass</li>
